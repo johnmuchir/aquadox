@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F0F9FF"/>
+  <rect y="360" width="800" height="240" fill="#DCFCE7"/>
+  <rect y="360" width="800" height="10" fill="#16A34A" opacity="0.35"/>
+
+  <!-- Mainline Pipes -->
+  <path d="M80 350 H720" stroke="#0F52BA" stroke-width="14" stroke-linecap="round"/>
+  <path d="M180 350 V490 H660" stroke="#0EA5E9" stroke-width="10" fill="none" stroke-linejoin="round"/>
+  <path d="M180 420 H660" stroke="#0EA5E9" stroke-width="10" fill="none"/>
+
+  <!-- Drip Emitters -->
+  <g fill="#0284C7">
+    <circle cx="250" cy="420" r="6"/><circle cx="330" cy="420" r="6"/><circle cx="410" cy="420" r="6"/>
+    <circle cx="490" cy="420" r="6"/><circle cx="570" cy="420" r="6"/>
+    <circle cx="250" cy="490" r="6"/><circle cx="330" cy="490" r="6"/><circle cx="410" cy="490" r="6"/>
+    <circle cx="490" cy="490" r="6"/><circle cx="570" cy="490" r="6"/>
+  </g>
+
+  <!-- Overhead Sprinklers -->
+  <g>
+    <rect x="295" y="275" width="10" height="75" fill="#0B2545"/>
+    <path d="M300 275 C270 230, 220 225, 195 255" stroke="#0EA5E9" stroke-width="3.5" stroke-dasharray="6 5" fill="none"/>
+    <path d="M300 275 C330 230, 380 225, 405 255" stroke="#0EA5E9" stroke-width="3.5" stroke-dasharray="6 5" fill="none"/>
+
+    <rect x="545" y="275" width="10" height="75" fill="#0B2545"/>
+    <path d="M550 275 C520 230, 470 225, 445 255" stroke="#0EA5E9" stroke-width="3.5" stroke-dasharray="6 5" fill="none"/>
+    <path d="M550 275 C580 230, 630 225, 655 255" stroke="#0EA5E9" stroke-width="3.5" stroke-dasharray="6 5" fill="none"/>
+  </g>
+
+  <!-- Booster Pump & Valve Station -->
+  <rect x="70" y="275" width="90" height="75" rx="10" fill="#0B2545"/>
+  <circle cx="115" cy="312" r="20" fill="#0EA5E9"/>
+  <rect x="92" y="245" width="46" height="30" rx="5" fill="#FFFFFF" stroke="#0B2545" stroke-width="3"/>
+
+  <!-- Header Badge -->
+  <rect x="55" y="45" width="380" height="46" rx="23" fill="#0B2545"/>
+  <text x="80" y="74" font-family="system-ui, sans-serif" font-weight="700" font-size="18" fill="#FFFFFF">IRRIGATION &amp; PLUMBING DISTRIBUTION</text>
+  <text x="55" y="128" font-family="system-ui, sans-serif" font-weight="600" font-size="16" fill="#0F52BA">Pressurized HDPE / PVC Mains, Drip Lines &amp; Automated Valves</text>
+</svg>

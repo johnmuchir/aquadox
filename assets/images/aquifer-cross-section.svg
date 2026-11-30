@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+    <linearGradient id="aquifer" x1="0" y1="400" x2="800" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0B2545"/>
+    </linearGradient>
+  </defs>
+  <!-- Sky & Surface -->
+  <rect width="800" height="210" fill="url(#sky)"/>
+  <rect y="200" width="800" height="55" fill="#84CC16" opacity="0.28"/>
+  <rect y="210" width="800" height="80" fill="#B45309" opacity="0.22"/>
+  <rect y="290" width="800" height="110" fill="#78350F" opacity="0.28"/>
+  <rect y="400" width="800" height="200" fill="url(#aquifer)"/>
+
+  <!-- Water waves inside aquifer -->
+  <path d="M0 430 Q100 415 200 430 T400 430 T600 430 T800 430" stroke="#38BDF8" stroke-width="3" fill="none" opacity="0.7"/>
+  <path d="M0 475 Q100 460 200 475 T400 475 T600 475 T800 475" stroke="#7DD3FC" stroke-width="2.5" fill="none" opacity="0.5"/>
+  <path d="M0 520 Q100 505 200 520 T400 520 T600 520 T800 520" stroke="#BAE6FD" stroke-width="2" fill="none" opacity="0.4"/>
+
+  <!-- Borehole Casing & Screen -->
+  <rect x="372" y="185" width="56" height="365" fill="#E2E8F0" stroke="#0B2545" stroke-width="4"/>
+  <rect x="384" y="210" width="32" height="325" fill="#0EA5E9" opacity="0.35"/>
+  <!-- Slotted Screen -->
+  <g stroke="#0F52BA" stroke-width="3">
+    <line x1="378" y1="420" x2="422" y2="420"/>
+    <line x1="378" y1="436" x2="422" y2="436"/>
+    <line x1="378" y1="452" x2="422" y2="452"/>
+    <line x1="378" y1="468" x2="422" y2="468"/>
+    <line x1="378" y1="484" x2="422" y2="484"/>
+    <line x1="378" y1="500" x2="422" y2="500"/>
+  </g>
+  <!-- Submersible Pump -->
+  <rect x="388" y="430" width="24" height="62" rx="4" fill="#0B2545"/>
+  <rect x="395" y="160" width="10" height="270" fill="#1366D6"/>
+
+  <!-- Elevated Tank on Tower -->
+  <line x1="560" y1="210" x2="585" y2="95" stroke="#334155" stroke-width="5"/>
+  <line x1="670" y1="210" x2="645" y2="95" stroke="#334155" stroke-width="5"/>
+  <line x1="568" y1="170" x2="662" y2="170" stroke="#475569" stroke-width="4"/>
+  <line x1="576" y1="130" x2="654" y2="130" stroke="#475569" stroke-width="4"/>
+  <rect x="572" y="40" width="86" height="58" rx="10" fill="#0F52BA"/>
+  <rect x="595" y="32" width="40" height="10" rx="4" fill="#0B2545"/>
+  <path d="M400 160 H520 V115 H572" stroke="#1366D6" stroke-width="6" fill="none" stroke-linejoin="round"/>
+
+  <!-- Control Panel -->
+  <rect x="235" y="135" width="66" height="75" rx="6" fill="#FFFFFF" stroke="#0B2545" stroke-width="4"/>
+  <rect x="247" y="147" width="42" height="22" rx="3" fill="#0B2545"/>
+  <circle cx="256" cy="184" r="5" fill="#25D366"/>
+  <circle cx="278" cy="184" r="5" fill="#0EA5E9"/>
+  <path d="M301 180 H388" stroke="#0B2545" stroke-width="3" stroke-dasharray="6 4"/>
+
+  <!-- Labels -->
+  <g font-family="system-ui, sans-serif" font-weight="700" font-size="16" fill="#0B2545">
+    <rect x="30" y="34" width="230" height="38" rx="19" fill="#FFFFFF" opacity="0.92"/>
+    <text x="50" y="58">BOREHOLE &amp; PUMP SYSTEM</text>
+    <rect x="30" y="232" width="165" height="32" rx="6" fill="#FFFFFF" opacity="0.9"/>
+    <text x="44" y="253" font-size="14">Topsoil &amp; Clay Layer</text>
+    <rect x="30" y="325" width="195" height="32" rx="6" fill="#FFFFFF" opacity="0.9"/>
+    <text x="44" y="346" font-size="14">Fractured Rock Formation</text>
+    <rect x="30" y="445" width="225" height="36" rx="6" fill="#FFFFFF" opacity="0.95"/>
+    <text x="44" y="468" font-size="14" fill="#0F52BA">Confined Water Aquifer Zone</text>
+  </g>
+</svg>
