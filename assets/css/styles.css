@@ -736,7 +736,7 @@ ul {
    ========================================================================== */
 .trust-strip {
   background: var(--white);
-  padding-block: 1.75rem;
+  padding-block: 1rem;
   border-bottom: 1px solid var(--slate-200);
 }
 
