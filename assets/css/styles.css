@@ -743,22 +743,22 @@ ul {
 .trust-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 1.25rem;
+  gap: 1rem;
 }
 
 .trust-stat {
   display: flex;
   align-items: center;
   gap: 0.9rem;
-  padding: 0.75rem 1rem;
+  padding: 1px;
   border-radius: var(--radius-md);
   background: var(--mist-50);
   border: 1px solid var(--aqua-100);
 }
 
 .trust-stat__icon {
-  width: 46px;
-  height: 46px;
+  width: 40px;
+  height: 40px;
   border-radius: var(--radius-sm);
   background: linear-gradient(135deg, var(--blue-600), var(--aqua-500));
   color: var(--white);
@@ -774,7 +774,7 @@ ul {
 
 .trust-stat__value {
   font-family: var(--font-heading);
-  font-size: 1.35rem;
+  font-size: 1rem;
   font-weight: 800;
   color: var(--navy-900);
   line-height: 1.1;
@@ -1291,7 +1291,7 @@ ul {
   right: 1.25rem;
   bottom: 5.25rem;
   z-index: 950;
-  display: inline-flex;
+  display: none;
   align-items: center;
   gap: 0.55rem;
   padding: 0.78rem 1.15rem;
