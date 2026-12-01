@@ -736,25 +736,30 @@ ul {
    ========================================================================== */
 .trust-strip {
   background: var(--white);
-  padding-block: 1rem;
+  padding-block: 1.25rem;
   border-bottom: 1px solid var(--slate-200);
-  display: none;
 }
 
 .trust-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
 }
 
 .trust-stat {
-  display: flex;
-  align-items: center;
-  gap: 0.9rem;
-  padding: 1px;
+  display: grid;
+  grid-template-columns: 1fr;
+  align-content: start;
+  gap: 0.55rem;
+  padding: 0.85rem;
+  min-width: 0;
   border-radius: var(--radius-md);
   background: var(--mist-50);
   border: 1px solid var(--aqua-100);
+}
+
+.trust-stat > div {
+  min-width: 0;
 }
 
 .trust-stat__icon {
@@ -775,16 +780,17 @@ ul {
 
 .trust-stat__value {
   font-family: var(--font-heading);
-  font-size: 1rem;
+  font-size: 0.98rem;
   font-weight: 800;
   color: var(--navy-900);
-  line-height: 1.1;
+  line-height: 1.15;
 }
 
 .trust-stat__label {
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   color: var(--slate-600);
   font-weight: 500;
+  line-height: 1.35;
 }
 
 /* ==========================================================================
@@ -1395,7 +1401,16 @@ ul {
     grid-template-columns: repeat(2, 1fr);
   }
   .trust-grid {
-    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+  }
+  .trust-stat {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 0.85rem;
+    padding: 0.85rem 1rem;
+  }
+  .trust-stat__value {
+    font-size: 1.08rem;
   }
 }
 
@@ -1431,6 +1446,7 @@ ul {
     display: none;
   }
   .whatsapp-float {
+    display: inline-flex;
     bottom: 1.5rem;
   }
   .site-footer {
@@ -1450,6 +1466,9 @@ ul {
   .hero__grid {
     grid-template-columns: 1.2fr 0.8fr;
     gap: 3.25rem;
+  }
+  .trust-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
   .grid--3 {
     grid-template-columns: repeat(3, 1fr);
