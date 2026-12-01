@@ -7,7 +7,7 @@
 (function () {
   "use strict";
 
-  const WHATSAPP_NUMBER = "254718768435";
+  const WHATSAPP_NUMBER = "254734720875";
   const COMPANY_EMAIL = "aquadox2030@gmail.com";
 
   // 1. Sticky Header Scroll State
